@@ -1,0 +1,16 @@
+{
+  "name": "10x-life-os",
+  "owner": {
+    "name": "10X Life OS"
+  },
+  "metadata": {
+    "description": "Bộ quy trình làm việc cùng Claude dành cho chủ doanh nghiệp"
+  },
+  "plugins": [
+    {
+      "name": "phong-chien-luoc",
+      "source": "./plugins/phong-chien-luoc",
+      "description": "Đi từ một vấn đề tới một giải pháp dùng được, qua bảy đoạn"
+    }
+  ]
+}
