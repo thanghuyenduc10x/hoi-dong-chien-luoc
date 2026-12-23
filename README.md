@@ -3,7 +3,7 @@
 Một đội agent làm việc trong Claude Code, dành cho chủ doanh nghiệp. Anh chị kể chuyện đang vướng. Đội hỏi, tìm gốc, đưa ra vài cách, rồi làm tới khi có thứ dùng được.
 
 ## Đội có ai
-Anh chị chỉ nói chuyện với **người điều phối**. Phía sau có bốn vai: **Tìm gốc**, **Phản biện**, **Người làm**, **Người chấm**. Mỗi vai có bản mô tả công việc riêng, cả đội theo một hiến chương. Xem [CHUYEN-GIAO.md](CHUYEN-GIAO.md).
+Anh chị chỉ nói chuyện với **COO**, người điều phối. Phía sau có bốn vai: **Tìm gốc**, **Phản biện**, **Người làm**, **Người chấm**. Mỗi vai có bản mô tả công việc riêng, cả đội theo một hiến chương. Xem [CHUYEN-GIAO.md](CHUYEN-GIAO.md).
 
 ## Được gì
 Bảy đoạn: vấn đề, phỏng vấn lại, giải pháp, test tình huống, chốt việc, thứ tự làm, rồi làm, chấm, trả.

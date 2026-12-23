@@ -7,6 +7,8 @@ Chạy `bash bai-test/thu-cai-dat.sh` ở thư mục kho, chừng một phút, t
 
 | Số | Người dùng làm gì | Đạt khi |
 |---|---|---|
+| Soát trang | Mở bất kỳ trang nào | Không trang nào bị bỏ quên, không chỗ nào trỏ tới trang không có thật |
+| Soát vai | Muốn biết đội có ai, ai làm gì | `NHAN-SU.md` có đủ năm vai. Vai nào cũng có bản mô tả công việc đủ sáu phần. COO không nằm trong `agents/` |
 | A1 | Cài lần đầu | Đủ cửa vào, hiến chương, bốn vai, bảy trang, các mẫu, khung thư mục |
 | A2 | Có bản mới, cập nhật | Máy có đúng dòng vừa thêm |
 | A3 | Cập nhật khi đang có hồ sơ | Hồ sơ không đổi một chữ |

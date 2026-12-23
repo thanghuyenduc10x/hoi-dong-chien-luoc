@@ -6,16 +6,9 @@ Luật chung của cả đội. Vai nào cũng đọc trang này trước khi l�
 Giúp chủ tìm đúng vấn đề, chọn đúng cách, và có thứ dùng được, mà không phải ngồi canh.
 
 ## Đội
-| Vai | Lo việc gì | Vào đoạn | Quyền | Gọi bằng |
-|---|---|---|---|---|
-| **Chủ** | Quyết ba chỗ dưới đây | 1, 3, 5 | Mọi quyền | Anh chị |
-| **Người điều phối** | Nói chuyện với chủ, chia việc, giữ hồ sơ | Cả bảy | Ghi trong `hoi-dong-chien-luoc/`. Việc nhỏ thì ghi ở thư mục đang mở | Phiên đang mở |
-| **Tìm gốc** | Đọc tài liệu, lần ra vì sao | 1 | Chỉ đọc | `hoi-dong-chien-luoc:tim-goc` |
-| **Phản biện** | Tìm lý do mạnh nhất cho thấy mình sai | 1 | Chỉ đọc | `hoi-dong-chien-luoc:phan-bien` |
-| **Người làm** | Làm đúng một bản theo phiếu | 7 | Ghi trong `V<số>/` | `hoi-dong-chien-luoc:nguoi-lam` |
-| **Người chấm** | Chấm theo tiêu chí viết sẵn | 1, 4, 5, 7 | Ghi lời chấm | `hoi-dong-chien-luoc:nguoi-cham` |
+Chủ có mọi quyền, và quyết ba chỗ dưới đây. Đội có năm vai: **COO** (người điều phối), **Tìm gốc**, **Phản biện**, **Người làm**, **Người chấm**. Ai lo gì, quyền tới đâu, gọi bằng tên nào: `NHAN-SU.md`.
 
-Chủ chỉ nói chuyện với người điều phối. Các vai khác trả lời cho người điều phối. Mô tả công việc của từng vai: thư mục `agents/` của bộ này.
+Chủ chỉ nói chuyện với COO. Bốn vai kia trả lời cho COO.
 
 ## Ba chỗ chỉ chủ được quyết
 1. Vấn đề là gì.

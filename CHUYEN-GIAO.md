@@ -1,6 +1,6 @@
 # Chuyển giao Hội đồng Chiến lược
 
-Thứ anh chị nhận là **một đội agent**, không phải một câu lệnh. Đội có người điều phối, bốn vai phía sau, một hiến chương, một quy trình bảy đoạn, một bộ mẫu và một bộ bài test. Cài vào Claude Code là đội có mặt.
+Thứ anh chị nhận là **một đội agent**, không phải một câu lệnh. Đội có COO điều phối, bốn vai phía sau, một hiến chương, một quy trình bảy đoạn, một bộ mẫu và một bộ bài test. Cài vào Claude Code là đội có mặt.
 
 Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận bàn giao, người sửa, người dạy lại.
 
@@ -10,7 +10,7 @@ Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận
                     CHỦ
         quyết ba chỗ, chỉ nói với một người
                      │
-              NGƯỜI ĐIỀU PHỐI
+            COO, NGƯỜI ĐIỀU PHỐI
       hỏi, chia việc, giữ hồ sơ, báo kết quả
      ┌──────────┬────┴─────┬───────────┐
  TÌM GỐC    PHẢN BIỆN   NGƯỜI LÀM   NGƯỜI CHẤM
@@ -21,13 +21,17 @@ Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận
 | Trang | Trong đó có gì |
 |---|---|
 | [Hiến chương](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/HIEN-CHUONG.md) | Đội để làm gì, ai được quyết gì, tám điều luật, an toàn |
-| [Người điều phối](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/SKILL.md) | Cửa vào: mở họp, hỏi chủ, dẫn qua bảy đoạn |
+| [Nhân sự](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/NHAN-SU.md) | Danh sách năm vai: lo việc gì, vào đoạn nào, quyền tới đâu |
+| [COO](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/COO.md) | Mô tả công việc |
+| [Cửa vào](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/SKILL.md) | Cách COO mở họp, hỏi chủ, dẫn qua bảy đoạn |
 | [Tìm gốc](plugins/hoi-dong-chien-luoc/agents/tim-goc.md) | Mô tả công việc |
 | [Phản biện](plugins/hoi-dong-chien-luoc/agents/phan-bien.md) | Mô tả công việc |
 | [Người làm](plugins/hoi-dong-chien-luoc/agents/nguoi-lam.md) | Mô tả công việc |
 | [Người chấm](plugins/hoi-dong-chien-luoc/agents/nguoi-cham.md) | Mô tả công việc |
 
 Mỗi bản mô tả công việc có cùng sáu phần: có mặt để làm gì, nhận gì, làm gì, trả ra gì, không được làm gì, thế nào là đạt.
+
+**Vì sao thư mục `agents/` chỉ có bốn trang?** COO là phiên đang nói chuyện với chủ, không phải vai được gọi ra. Đặt COO vào `agents/` thì Claude sẽ gọi thêm một COO nữa.
 
 ## 2. Đội làm việc thế nào
 
@@ -85,10 +89,12 @@ hoi-dong-chien-luoc/
 ├── bai-test/                 kịch bản, lời chủ mẫu, lệnh thử cài
 ├── .claude-plugin/           để Claude nhận ra kho
 └── plugins/hoi-dong-chien-luoc/
-    ├── agents/               mô tả công việc, mỗi vai một trang
+    ├── agents/               mô tả công việc bốn vai phía sau
     └── skills/hop-chien-luoc/
         ├── HIEN-CHUONG.md    luật chung của cả đội
-        ├── SKILL.md          người điều phối, cửa vào
+        ├── NHAN-SU.md        danh sách năm vai
+        ├── COO.md            mô tả công việc COO
+        ├── SKILL.md          cửa vào, COO đọc đầu tiên
         ├── huong-dan/        bảy đoạn, đánh số 1 tới 7
         ├── mau/              mẫu trống
         ├── khung-du-an/      chép sang máy của chủ
@@ -101,7 +107,7 @@ hoi-dong-chien-luoc/
 | `.claude-plugin/`, `plugin.json`, `marketplace.json` | Claude Code | Không. Đổi là không cài được |
 | `skills/`, `SKILL.md`, `agents/` | Claude Code | Không. Đổi là Claude không thấy đội |
 | `name`, `description`, `tools` ở đầu trang | Claude Code | Giữ chữ khoá. `name` viết không dấu, nối bằng gạch ngang |
-| `HIEN-CHUONG.md`, `huong-dan/`, `mau/`, `khung-du-an/`, `nguon.md` | Mình | Được, nhưng phải sửa mọi chỗ trỏ tới nó |
+| `HIEN-CHUONG.md`, `NHAN-SU.md`, `COO.md`, `huong-dan/`, `mau/`, `khung-du-an/`, `nguon.md` | Mình | Được, nhưng phải sửa mọi chỗ trỏ tới nó |
 | `CHUYEN-GIAO.md`, `bai-test/` | Mình, cho người đọc | Được. Claude không cần tới khi chạy |
 
 Claude không đoán nghĩa của tên file. Nó đọc `SKILL.md` trước, rồi mở đúng những trang `SKILL.md` chỉ tới. Trang nào không được chỉ tới thì coi như không có, bài thử nhóm A tự bắt lỗi này. Đừng để luật trong một file `CLAUDE.md` ở kho: người cài không nhận được.
@@ -112,7 +118,7 @@ Claude không đoán nghĩa của tên file. Nó đọc `SKILL.md` trước, r�
 | Muốn đổi | Sửa trang |
 |---|---|
 | Luật cả đội, an toàn | `HIEN-CHUONG.md` |
-| Một vai làm gì, không được làm gì | Trang của vai đó trong `agents/` |
+| Một vai làm gì, không được làm gì | Trang của vai đó trong `agents/`, COO thì `COO.md`. Đổi quyền thì sửa cả `NHAN-SU.md` |
 | Cách đi một đoạn | Trang của đoạn đó trong `huong-dan/` |
 | Cách hỏi chủ, số câu hỏi | `SKILL.md` |
 

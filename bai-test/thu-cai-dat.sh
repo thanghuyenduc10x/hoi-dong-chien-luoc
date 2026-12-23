@@ -25,6 +25,14 @@ grep -rhoE '`[A-Za-z0-9_/.-]+\.(md|sh|json)`' --include='*.md' . | tr -d '`' | s
   case "$b" in HO-SO.md|KIEM-V*.md|CLAUDE.md) ;; *) [ -n "$(find . -name "$b")" ] || echo "không có thật: $r";; esac; done >>"$W/trang.txt"
 cat "$W/trang.txt"; [ ! -s "$W/trang.txt" ]; ket "Soát trang: không trang nào bị bỏ quên hay trỏ sai" $?
 
+# Năm vai, vai nào cũng có bản mô tả đủ sáu phần. COO là phiên đang mở, để trong agents/ sẽ bị gọi ra như vai phụ.
+( cd plugins/hoi-dong-chien-luoc; NS=skills/hop-chien-luoc/NHAN-SU.md; COO=skills/hop-chien-luoc/COO.md
+  for f in "$COO" agents/*.md; do for p in "Có mặt để" "Nhận" "Làm" "Trả ra" "Không được" "Đạt khi"; do grep -qF "**$p" "$f" 2>/dev/null || echo "$f thiếu phần: $p"; done; done
+  for f in agents/*.md; do grep -qF "hoi-dong-chien-luoc:$(basename "$f" .md)" "$NS" 2>/dev/null || echo "NHAN-SU.md thiếu: $f"; done
+  grep -qF 'COO.md' "$NS" 2>/dev/null || echo "NHAN-SU.md thiếu COO"
+  if ls agents | grep -qi coo; then echo "COO nằm nhầm trong agents/"; fi ) >"$W/vai.txt"
+cat "$W/vai.txt"; [ ! -s "$W/vai.txt" ]; ket "Soát vai: đủ năm vai, mỗi vai đủ sáu phần" $?
+
 claude plugin marketplace add vi-du/hoi-dong-chien-luoc >"$W/a1.txt" 2>&1 && claude plugin install $TEN >>"$W/a1.txt" 2>&1
 D="$(trong_may)"; (cd plugins/hoi-dong-chien-luoc && find . -type f ! -name .DS_Store | sort) >"$W/can.txt"
 (cd "$D/../.." 2>/dev/null && find . -type f ! -name .DS_Store | sort) >"$W/co.txt"
