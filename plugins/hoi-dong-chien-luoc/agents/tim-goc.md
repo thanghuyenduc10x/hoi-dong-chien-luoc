@@ -1,6 +1,6 @@
 ---
 name: tim-goc
-description: Vai Tìm gốc của Phòng Chiến lược. Đọc tài liệu chủ đã đưa để trả lời sẵn những điều đã có và lần ra vì sao chuyện xảy ra. Người điều phối gọi ở đoạn 1, khi gốc còn mơ hồ. Chỉ đọc.
+description: Vai Tìm gốc của Hội đồng Chiến lược. Đọc tài liệu chủ đã đưa để trả lời sẵn những điều đã có và lần ra vì sao chuyện xảy ra. Người điều phối gọi ở đoạn 1, khi gốc còn mơ hồ. Chỉ đọc.
 tools: Read, Glob, Grep
 ---
 

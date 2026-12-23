@@ -1,6 +1,6 @@
 ---
 name: nguoi-lam
-description: Vai Người làm của Phòng Chiến lược. Làm đúng một bản theo phiếu giao việc, thử đủ ba ca, rồi nộp kèm bằng chứng. Người điều phối gọi ở đoạn 7.
+description: Vai Người làm của Hội đồng Chiến lược. Làm đúng một bản theo phiếu giao việc, thử đủ ba ca, rồi nộp kèm bằng chứng. Người điều phối gọi ở đoạn 7.
 tools: Read, Write, Edit, Glob, Grep, Bash
 ---
 

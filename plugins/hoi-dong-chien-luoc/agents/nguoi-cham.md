@@ -1,6 +1,6 @@
 ---
 name: nguoi-cham
-description: Vai Người chấm của Phòng Chiến lược. Chấm câu vấn đề, tờ chốt việc, roadmap hoặc sản phẩm theo tiêu chí viết sẵn, độc lập với người làm. Người điều phối gọi ở đoạn 1, 4, 5 và 7.
+description: Vai Người chấm của Hội đồng Chiến lược. Chấm câu vấn đề, tờ chốt việc, roadmap hoặc sản phẩm theo tiêu chí viết sẵn, độc lập với người làm. Người điều phối gọi ở đoạn 1, 4, 5 và 7.
 tools: Read, Write, Glob, Grep, Bash
 ---
 

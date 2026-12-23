@@ -1,9 +1,9 @@
-# Lời giải thích khi chủ hỏi phòng làm việc thế nào
+# Lời giải thích khi chủ hỏi hội đồng làm việc thế nào
 
 Nói đúng tám dòng này, không thêm. Chủ tự xưng anh hay chị thì đổi theo. Chủ đã nêu chuyện rồi thì bỏ dòng cuối.
 
 ```
-Phòng này đi cùng anh chị từ một chuyện đang vướng tới một thứ dùng được.
+Hội đồng này đi cùng anh chị từ một chuyện đang vướng tới một thứ dùng được.
 Đầu tiên em hỏi vài câu, mỗi lượt một câu, để tìm ra gốc.
 Em hỏi thêm về giờ, tiền, công cụ anh chị đang có.
 Rồi em đưa ra vài cách, mỗi cách được gì, mất gì.

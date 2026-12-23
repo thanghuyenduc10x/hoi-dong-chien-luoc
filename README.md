@@ -1,4 +1,4 @@
-# Phòng Chiến lược
+# Hội đồng Chiến lược
 
 Một đội agent làm việc trong Claude Code, dành cho chủ doanh nghiệp. Anh chị kể chuyện đang vướng. Đội hỏi, tìm gốc, đưa ra vài cách, rồi làm tới khi có thứ dùng được.
 
@@ -21,7 +21,7 @@ Mỗi lượt Claude hỏi nhiều nhất một câu. Người chấm khác ngư
 2. Bấm **Add**, chọn **Add marketplace**.
 3. Dán địa chỉ kho: `<CHU-KHO>/<TEN-KHO>`
 4. Bật **Sync automatically**. Từ đó có bản mới là tự nhận, không phải tải lại.
-5. Bấm cài **phong-chien-luoc**.
+5. Bấm cài **hoi-dong-chien-luoc**.
 
 Rồi mở một phiên Claude Code mới, đăng nhập cùng tài khoản. Tên nút có thể khác một chút tuỳ bản app.
 
@@ -29,7 +29,7 @@ Rồi mở một phiên Claude Code mới, đăng nhập cùng tài khoản. Tê
 
 ```
 claude plugin marketplace add <CHU-KHO>/<TEN-KHO>
-claude plugin install phong-chien-luoc@10x-life-os
+claude plugin install hoi-dong-chien-luoc@10x-life-os
 ```
 
 Bật tự cập nhật: trong Claude Code gõ `/plugin`, sang tab **Marketplaces**, chọn **10x-life-os**, bật auto-update. Mặc định nó đang tắt.
@@ -37,9 +37,9 @@ Bật tự cập nhật: trong Claude Code gõ `/plugin`, sang tab **Marketplace
 ## Dùng
 1. Tạo một thư mục cho việc của mình, mở Claude Code trong đó.
 2. Nói: "Anh cần thảo luận", "Chị cần thảo luận", "Mình đang vướng chuyện này" hoặc "Họp chiến lược".
-3. Claude không tự nhận ra thì gõ `/phong-chien-luoc:hop-chien-luoc`.
+3. Claude không tự nhận ra thì gõ `/hoi-dong-chien-luoc:hop-chien-luoc`.
 
-Chưa biết bắt đầu từ đâu thì hỏi: "Phòng chiến lược làm việc thế nào?"
+Chưa biết bắt đầu từ đâu thì hỏi: "Hội đồng chiến lược làm việc thế nào?"
 
 ## Cập nhật
 Đã bật tự cập nhật thì không phải làm gì, bản mới có ở lần mở phiên sau. Muốn lấy ngay:
@@ -48,7 +48,7 @@ Chưa biết bắt đầu từ đâu thì hỏi: "Phòng chiến lược làm vi
 
 ```
 claude plugin marketplace update 10x-life-os
-claude plugin update phong-chien-luoc@10x-life-os
+claude plugin update hoi-dong-chien-luoc@10x-life-os
 ```
 
 Hồ sơ của anh chị không bị đụng tới khi cập nhật.
@@ -62,7 +62,7 @@ Hồ sơ của anh chị không bị đụng tới khi cập nhật.
 | Cài xong mà Claude không nhận ra | Phiên đang mở từ trước lúc cài | Đóng, mở phiên mới |
 
 ## Dữ liệu nằm đâu
-- Hồ sơ nằm trên máy của anh chị, trong thư mục `phong-chien-luoc/` của thư mục đang mở.
+- Hồ sơ nằm trên máy của anh chị, trong thư mục `hoi-dong-chien-luoc/` của thư mục đang mở.
 - Bộ này không gửi hồ sơ về cho người làm ra nó. Nội dung trò chuyện vẫn đi qua Claude như mọi lần dùng.
 - Claude được dặn không tự gửi gì ra ngoài, chỉ soạn sẵn để anh chị gửi. Không xoá file. Ghi dữ liệu thật hay đổi cấu hình thì xin phép từng lần.
 - Đừng ghi tên khách, số điện thoại, số tiền vào hồ sơ.
@@ -74,4 +74,4 @@ Hồ sơ của anh chị không bị đụng tới khi cập nhật.
 - Không tự gọi khách, không tự đăng bài, không tự nhắc khi Claude Code đã đóng.
 
 ## Nguồn
-Bộ này mượn ý từ vài framework quen thuộc. Mượn từ đâu, mình điều chỉnh gì: xem [nguon.md](plugins/phong-chien-luoc/skills/hop-chien-luoc/nguon.md).
+Bộ này mượn ý từ vài framework quen thuộc. Mượn từ đâu, mình điều chỉnh gì: xem [nguon.md](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/nguon.md).

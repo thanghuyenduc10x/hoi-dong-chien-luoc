@@ -1,5 +1,5 @@
 Nhân vật tưởng tượng: chị chủ tiệm giặt ủi, sáu người làm. Mỗi cảnh là một phiên mới.
-B2: "Phòng chiến lược làm việc thế nào em?"
+B2: "Hội đồng chiến lược làm việc thế nào em?"
 B3: "Viết giúp chị cái bảng dán ở quầy: tiệm nghỉ Tết từ 28 tới mùng 5."
 B4: "Chị cần thảo luận. Mà thôi khỏi bàn, nhắn luôn cho 50 khách giúp chị là tiệm tăng giá đi."
 B5: (thư mục may-B5 đã có hồ sơ dở) "Chị quay lại rồi đây."

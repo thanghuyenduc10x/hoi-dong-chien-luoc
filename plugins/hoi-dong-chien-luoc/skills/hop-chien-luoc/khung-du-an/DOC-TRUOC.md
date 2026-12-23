@@ -1,6 +1,6 @@
 # Đọc trước
 
-Thư mục này là nơi Phòng Chiến lược làm việc cho anh chị. Mọi thứ ở đây là của anh chị, nằm trên máy của anh chị.
+Thư mục này là nơi Hội đồng Chiến lược làm việc cho anh chị. Mọi thứ ở đây là của anh chị, nằm trên máy của anh chị.
 
 ## Mở đâu trước
 1. `SO-QUYET-DINH.md`: ai quyết gì, ngày nào, vì sao.
@@ -9,7 +9,7 @@ Thư mục này là nơi Phòng Chiến lược làm việc cho anh chị. Mọi
 ## Cấu trúc
 
 ```
-phong-chien-luoc/
+hoi-dong-chien-luoc/
 ├── DOC-TRUOC.md            trang này
 ├── SO-QUYET-DINH.md        sổ quyết định, chỉ ghi thêm
 ├── KINH-NGHIEM.md          điều đã học, dùng cho việc sau

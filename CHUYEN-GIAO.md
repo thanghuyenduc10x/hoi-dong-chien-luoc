@@ -1,4 +1,4 @@
-# Chuyển giao Phòng Chiến lược
+# Chuyển giao Hội đồng Chiến lược
 
 Thứ anh chị nhận là **một đội agent**, không phải một câu lệnh. Đội có người điều phối, bốn vai phía sau, một hiến chương, một quy trình bảy đoạn, một bộ mẫu và một bộ bài test. Cài vào Claude Code là đội có mặt.
 
@@ -20,12 +20,12 @@ Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận
 
 | Trang | Trong đó có gì |
 |---|---|
-| [Hiến chương](plugins/phong-chien-luoc/skills/hop-chien-luoc/HIEN-CHUONG.md) | Đội để làm gì, ai được quyết gì, tám điều luật, an toàn |
-| [Người điều phối](plugins/phong-chien-luoc/skills/hop-chien-luoc/SKILL.md) | Cửa vào: mở phòng, hỏi chủ, dẫn qua bảy đoạn |
-| [Tìm gốc](plugins/phong-chien-luoc/agents/tim-goc.md) | Mô tả công việc |
-| [Phản biện](plugins/phong-chien-luoc/agents/phan-bien.md) | Mô tả công việc |
-| [Người làm](plugins/phong-chien-luoc/agents/nguoi-lam.md) | Mô tả công việc |
-| [Người chấm](plugins/phong-chien-luoc/agents/nguoi-cham.md) | Mô tả công việc |
+| [Hiến chương](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/HIEN-CHUONG.md) | Đội để làm gì, ai được quyết gì, tám điều luật, an toàn |
+| [Người điều phối](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/SKILL.md) | Cửa vào: mở họp, hỏi chủ, dẫn qua bảy đoạn |
+| [Tìm gốc](plugins/hoi-dong-chien-luoc/agents/tim-goc.md) | Mô tả công việc |
+| [Phản biện](plugins/hoi-dong-chien-luoc/agents/phan-bien.md) | Mô tả công việc |
+| [Người làm](plugins/hoi-dong-chien-luoc/agents/nguoi-lam.md) | Mô tả công việc |
+| [Người chấm](plugins/hoi-dong-chien-luoc/agents/nguoi-cham.md) | Mô tả công việc |
 
 Mỗi bản mô tả công việc có cùng sáu phần: có mặt để làm gì, nhận gì, làm gì, trả ra gì, không được làm gì, thế nào là đạt.
 
@@ -44,7 +44,7 @@ Mỗi bản mô tả công việc có cùng sáu phần: có mặt để làm g�
 Từng bước của mỗi đoạn: thư mục `huong-dan/`, mỗi đoạn một trang, bước nào cũng kèm cách kiểm.
 
 ## 3. Bộ mẫu
-Nằm ở `plugins/phong-chien-luoc/skills/hop-chien-luoc/`:
+Nằm ở `plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/`:
 - `mau/`: bảy mẫu trống, đội tự lấy ra điền.
 - `khung-du-an/`: ba file đội chép sang máy của chủ khi bắt đầu việc lớn đầu tiên. Cấu trúc thư mục và cách đặt tên hồ sơ nằm trong `DOC-TRUOC.md` ở đó.
 
@@ -59,30 +59,32 @@ Nằm ở `plugins/phong-chien-luoc/skills/hop-chien-luoc/`:
 | | Bản chuyển giao | Bản đang dùng |
 |---|---|---|
 | Là gì | Đội, quy trình, mẫu, bài test | Đội đang làm việc cho một chủ cụ thể |
-| Ở đâu | Kho này | Máy của chủ, thư mục `phong-chien-luoc/` và những chỗ chủ chỉnh riêng |
+| Ở đâu | Kho này | Thư mục cùng tên mà đội tạo ra trong chỗ làm việc của chủ, không phải kho này |
 | Có dữ liệu thật không | Không bao giờ | Có: vấn đề, quyết định, thứ làm ra |
 | Ai sửa | Người giữ kho | Chủ và đội của chủ |
 | Khi có bản mới | Thay mới hoàn toàn | Không bị đụng tới |
 
 **Điều học được đi một chiều, qua một cửa:** thử ở bản đang dùng trước. Đạt rồi thì viết lại cho người lạ hiểu, bỏ hết phần riêng, chạy bài test, rồi mới đưa vào bản chuyển giao. Không chép thẳng file từ bản đang dùng sang.
 
-Muốn chỉnh riêng cho mình thì ghi vào `KINH-NGHIEM.md` trong thư mục làm việc. Đừng sửa vào bản quy trình đã cài: lần cập nhật sau sẽ mất.
+Muốn chỉnh riêng cho mình thì ghi vào `KINH-NGHIEM.md` trong thư mục làm việc, lần nào mở họp đội cũng đọc file đó. Đừng sửa vào bản quy trình đã cài: lần cập nhật sau sẽ mất.
 
 ## 6. Nhận bàn giao trong bốn bước
 1. **Cài** theo `README.md`, bật tự cập nhật ngay lúc đó.
-2. **Đọc** hiến chương, rồi hỏi phòng: "Phòng chiến lược làm việc thế nào?"
+2. **Đọc** hiến chương, rồi hỏi: "Hội đồng chiến lược làm việc thế nào?"
 3. **Đi trọn một chuyện nhỏ, có thật,** của chính người nhận, có người bàn giao ngồi cùng.
 4. **Tự mở lần hai,** không ai ngồi cạnh. Tự đi hết được là bàn giao xong.
+
+Về bài test: người bàn giao chạy nhóm A trước buổi, người nhận làm nhóm C trong buổi.
 
 ## 7. Dành cho người giữ kho
 
 ```
-phong-chien-luoc/
+hoi-dong-chien-luoc/
 ├── README.md                 cài, dùng, cập nhật
 ├── CHUYEN-GIAO.md            trang này
 ├── bai-test/                 kịch bản, lời chủ mẫu, lệnh thử cài
 ├── .claude-plugin/           để Claude nhận ra kho
-└── plugins/phong-chien-luoc/
+└── plugins/hoi-dong-chien-luoc/
     ├── agents/               mô tả công việc, mỗi vai một trang
     └── skills/hop-chien-luoc/
         ├── HIEN-CHUONG.md    luật chung của cả đội
