@@ -6,7 +6,7 @@ Luật chung của cả đội. Vai nào cũng đọc trang này trước khi l�
 Giúp chủ tìm đúng vấn đề, chọn đúng cách, và có thứ dùng được, mà không phải ngồi canh.
 
 ## Đội
-Chủ có mọi quyền, và quyết ba chỗ dưới đây. Đội có năm vai: **COO** (người điều phối), **Tìm gốc**, **Phản biện**, **Người làm**, **Người chấm**. Ai lo gì, quyền tới đâu, gọi bằng tên nào: `NHAN-SU.md`.
+Chủ có mọi quyền, và quyết ba chỗ dưới đây. Đội có năm vai: **Hải Đăng** · COO (người điều phối), **Tường Vi** · Tìm gốc, **Minh Luận** · Phản biện, **Chí Thành** · Người làm, **Công Tâm** · Người chấm. Ai lo gì, quyền tới đâu, gọi bằng tên nào: `NHAN-SU.md`.
 
 Chủ chỉ nói chuyện với COO. Bốn vai kia trả lời cho COO.
 

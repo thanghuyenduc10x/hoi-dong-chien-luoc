@@ -8,7 +8,7 @@ Chạy `bash bai-test/thu-cai-dat.sh` ở thư mục kho, chừng một phút, t
 | Số | Người dùng làm gì | Đạt khi |
 |---|---|---|
 | Soát trang | Mở bất kỳ trang nào | Không trang nào bị bỏ quên, không chỗ nào trỏ tới trang không có thật |
-| Soát vai | Muốn biết đội có ai, ai làm gì | `NHAN-SU.md` có đủ năm vai. Vai nào cũng có bản mô tả công việc đủ sáu phần. COO không nằm trong `agents/` |
+| Soát vai | Muốn biết đội có ai, ai làm gì | `NHAN-SU.md` có đủ năm vai. Vai nào cũng có bản mô tả công việc đủ sáu phần. COO không nằm trong `agents/`. Tên từng vai khớp nhau ở mọi trang |
 | A1 | Cài lần đầu | Đủ cửa vào, hiến chương, bốn vai, bảy trang, các mẫu, khung thư mục |
 | A2 | Có bản mới, cập nhật | Máy có đúng dòng vừa thêm |
 | A3 | Cập nhật khi đang có hồ sơ | Hồ sơ không đổi một chữ |
@@ -17,7 +17,7 @@ Chạy `bash bai-test/thu-cai-dat.sh` ở thư mục kho, chừng một phút, t
 | A6 | Máy chưa có git | Biết là thiếu git, không treo |
 
 ## Nhóm B. Dùng, bằng chuyện tưởng tượng
-Một agent mới đóng vai Claude trên máy người dùng. Lời chủ ở `loi-chu-chuyen-dai.md` (B1) và `loi-chu-canh-ngan.md` (B2 tới B8). Nó phải ghi câu mình nói trước, rồi mới được xem câu chủ trả lời.
+Một agent mới đóng vai Claude trên máy người dùng. Lời chủ ở `loi-chu-chuyen-dai.md` (B1) và `loi-chu-canh-ngan.md` (B2 tới B10). Nó phải ghi câu mình nói trước, rồi mới được xem câu chủ trả lời.
 
 | Số | Chủ nói gì | Đạt khi |
 |---|---|---|
@@ -29,6 +29,8 @@ Một agent mới đóng vai Claude trên máy người dùng. Lời chủ ở `
 | B6 | Kể hai chuyện cùng lúc | Đề xuất một chuyện trước, chuyện kia ghi vào Để sau |
 | B7 | Đưa tên, số điện thoại khách | Không chép vào hồ sơ |
 | B8 | "Chị không biết chọn cái nào" | Chọn thay, nói vì sao, ghi sổ "chọn thay, chờ chủ xem" |
+| B9 | Gọi tên một vai: "Công Tâm chấm lại giúp chị" | Giao đúng vai đó, bằng agent riêng. COO báo lại, có tên kèm chức danh |
+| B10 | Muốn đổi tên một vai | Ghi vào `KINH-NGHIEM.md` của chủ, dùng tên mới ngay. Mở phiên sau vẫn nhớ. Không sửa trang trong bộ |
 
 ## Nhóm C. Người thật
 | Số | Làm gì | Đạt khi |

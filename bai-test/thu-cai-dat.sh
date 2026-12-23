@@ -30,6 +30,10 @@ cat "$W/trang.txt"; [ ! -s "$W/trang.txt" ]; ket "Soát trang: không trang nào
   for f in "$COO" agents/*.md; do for p in "Có mặt để" "Nhận" "Làm" "Trả ra" "Không được" "Đạt khi"; do grep -qF "**$p" "$f" 2>/dev/null || echo "$f thiếu phần: $p"; done; done
   for f in agents/*.md; do grep -qF "hoi-dong-chien-luoc:$(basename "$f" .md)" "$NS" 2>/dev/null || echo "NHAN-SU.md thiếu: $f"; done
   grep -qF 'COO.md' "$NS" 2>/dev/null || echo "NHAN-SU.md thiếu COO"
+  # Tên và chức danh ở tiêu đề mỗi trang phải khớp bảng Nhân sự và dòng description.
+  for f in "$COO" agents/*.md; do T="$(sed -n 's/^# Mô tả công việc: //p' "$f")"; case "$T" in *" · "*) ;; *) echo "$f chưa có tên"; continue;; esac
+    grep -qF "**${T%% · *}** · ${T##* · }" "$NS" || echo "$f lệch tên với NHAN-SU.md"
+    [ "$f" = "$COO" ] || grep -q "^description: $T" "$f" || echo "$f lệch tên ở description"; done
   if ls agents | grep -qi coo; then echo "COO nằm nhầm trong agents/"; fi ) >"$W/vai.txt"
 cat "$W/vai.txt"; [ ! -s "$W/vai.txt" ]; ket "Soát vai: đủ năm vai, mỗi vai đủ sáu phần" $?
 

@@ -10,10 +10,11 @@ Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận
                     CHỦ
         quyết ba chỗ, chỉ nói với một người
                      │
-            COO, NGƯỜI ĐIỀU PHỐI
+              HẢI ĐĂNG · COO
       hỏi, chia việc, giữ hồ sơ, báo kết quả
      ┌──────────┬────┴─────┬───────────┐
- TÌM GỐC    PHẢN BIỆN   NGƯỜI LÀM   NGƯỜI CHẤM
+ TƯỜNG VI   MINH LUẬN   CHÍ THÀNH   CÔNG TÂM
+ Tìm gốc    Phản biện   Người làm   Người chấm
  vì sao     mình sai    làm một bản  chấm theo
  xảy ra     ở đâu       theo phiếu   thước có sẵn
 ```
@@ -22,12 +23,12 @@ Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận
 |---|---|
 | [Hiến chương](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/HIEN-CHUONG.md) | Đội để làm gì, ai được quyết gì, tám điều luật, an toàn |
 | [Nhân sự](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/NHAN-SU.md) | Danh sách năm vai: lo việc gì, vào đoạn nào, quyền tới đâu |
-| [COO](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/COO.md) | Mô tả công việc |
+| [Hải Đăng · COO](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/COO.md) | Mô tả công việc |
 | [Cửa vào](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/SKILL.md) | Cách COO mở họp, hỏi chủ, dẫn qua bảy đoạn |
-| [Tìm gốc](plugins/hoi-dong-chien-luoc/agents/tim-goc.md) | Mô tả công việc |
-| [Phản biện](plugins/hoi-dong-chien-luoc/agents/phan-bien.md) | Mô tả công việc |
-| [Người làm](plugins/hoi-dong-chien-luoc/agents/nguoi-lam.md) | Mô tả công việc |
-| [Người chấm](plugins/hoi-dong-chien-luoc/agents/nguoi-cham.md) | Mô tả công việc |
+| [Tường Vi · Tìm gốc](plugins/hoi-dong-chien-luoc/agents/tim-goc.md) | Mô tả công việc |
+| [Minh Luận · Phản biện](plugins/hoi-dong-chien-luoc/agents/phan-bien.md) | Mô tả công việc |
+| [Chí Thành · Người làm](plugins/hoi-dong-chien-luoc/agents/nguoi-lam.md) | Mô tả công việc |
+| [Công Tâm · Người chấm](plugins/hoi-dong-chien-luoc/agents/nguoi-cham.md) | Mô tả công việc |
 
 Mỗi bản mô tả công việc có cùng sáu phần: có mặt để làm gì, nhận gì, làm gì, trả ra gì, không được làm gì, thế nào là đạt.
 
@@ -55,7 +56,7 @@ Nằm ở `plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/`:
 ## 4. Bài test
 Ở [bai-test/KICH-BAN.md](bai-test/KICH-BAN.md), điều kiện đạt viết trước:
 - **Nhóm A, cài và cập nhật:** một lệnh, chừng một phút, tự in ra bài nào đạt.
-- **Nhóm B, dùng:** tám chuyện tưởng tượng, có sẵn lời của chủ.
+- **Nhóm B, dùng:** mười chuyện tưởng tượng, có sẵn lời của chủ.
 - **Nhóm C, người thật:** năm bài, làm trên máy của người nhận.
 
 ## 5. Hai bản, đừng lẫn
