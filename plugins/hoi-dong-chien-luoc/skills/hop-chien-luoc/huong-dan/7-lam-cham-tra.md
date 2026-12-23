@@ -9,6 +9,7 @@ Vào khi có "thế nào là đạt" đã chốt và một version để làm. T
 4. **Sửa:** "đạt có điều kiện" là chưa đạt, trừ khi tự chấm. Sửa đúng điểm được nêu, chấm lại điểm đó.
 5. **Trả:** báo chủ ba dòng: kết quả, bằng chứng, chỗ chưa chắc.
 6. **Đo lại** đúng con số ở đoạn 1. Ghi số trước, số sau, ngày đo. Chưa tới lúc đo thì ghi ngày xem lại vào hồ sơ.
+7. **Rút một điều:** đề xuất chủ một dòng cho `KINH-NGHIEM.md`: điều học được, lần sau làm gì. Chủ đồng ý mới ghi.
 
 Trả V0 thì hỏi chủ một câu trả lời được bằng việc nhìn thấy, ví dụ: "Chị đưa tờ này cho một bạn ở quầy, bạn đó làm theo được không?" **Chủ chưa trả lời được thì V0 chưa xong:** đưa chủ ba câu để thử với người dùng, ghi ngày hẹn, dừng.
 

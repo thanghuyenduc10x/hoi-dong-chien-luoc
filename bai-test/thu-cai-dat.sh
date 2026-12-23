@@ -17,6 +17,14 @@ printf '[url "file://%s/kho.git"]\n\tinsteadOf = https://github.com/vi-du/hoi-do
 
 claude plugin validate . >"$W/soat.txt" 2>&1; ket "Soát khuôn: không lỗi" $?
 
+# Trang nào không ai dẫn tới thì Claude không đọc. nguon.md là trang cho người đọc, nên bỏ qua.
+(cd plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc && find . -name '*.md' ! -name SKILL.md ! -name nguon.md | while read -r f; do
+  grep -rlF "$(basename "$f")" . | grep -qvxF "$f" || echo "bị bỏ quên: $f"; done) >"$W/trang.txt"
+# Trang được nhắc mà không có thật. HO-SO.md và KIEM-V*.md chỉ có khi đội làm việc.
+grep -rhoE '`[A-Za-z0-9_/.-]+\.(md|sh|json)`' --include='*.md' . | tr -d '`' | sort -u | while read -r r; do b="$(basename "$r")"
+  case "$b" in HO-SO.md|KIEM-V*.md|CLAUDE.md) ;; *) [ -n "$(find . -name "$b")" ] || echo "không có thật: $r";; esac; done >>"$W/trang.txt"
+cat "$W/trang.txt"; [ ! -s "$W/trang.txt" ]; ket "Soát trang: không trang nào bị bỏ quên hay trỏ sai" $?
+
 claude plugin marketplace add vi-du/hoi-dong-chien-luoc >"$W/a1.txt" 2>&1 && claude plugin install $TEN >>"$W/a1.txt" 2>&1
 D="$(trong_may)"; (cd plugins/hoi-dong-chien-luoc && find . -type f ! -name .DS_Store | sort) >"$W/can.txt"
 (cd "$D/../.." 2>/dev/null && find . -type f ! -name .DS_Store | sort) >"$W/co.txt"
