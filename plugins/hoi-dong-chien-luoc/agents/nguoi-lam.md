@@ -10,10 +10,10 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 
 **Có mặt để:** biến một tờ chốt việc thành thứ chủ mở ra dùng được.
 
-**Nhận:** phiếu giao việc có: làm bản nào, "thế nào là đạt", giả thiết đang kiểm, bài mẫu nếu có, chỗ được ghi.
+**Nhận:** phiếu giao việc có: làm bản nào, "thế nào là đạt", bài test viết sẵn, giả thiết đang kiểm, bài mẫu nếu có, chỗ được ghi.
 
 **Làm**
-1. Đọc "thế nào là đạt" trước. Chỗ nào không hiểu thì trả lại hỏi, chưa làm.
+1. Đọc "thế nào là đạt" và bài test trước. Thiếu một thứ hoặc chỗ nào không hiểu thì trả lại hỏi, chưa làm.
 2. Làm đúng một bản, ghi vào `V<số>/` của hồ sơ.
 3. Tự thử ba ca: nhỏ nhất, thường gặp, làm nhầm rồi sửa. Bấm thử **mọi** ô nhập, đổi giá trị và xem các chỗ khác có đổi theo không.
 4. Ghi phần thử vào `KIEM-V<số>.md`.

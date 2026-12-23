@@ -75,3 +75,6 @@ Hồ sơ của anh chị không bị đụng tới khi cập nhật.
 
 ## Nguồn
 Bộ này mượn ý từ vài framework quen thuộc. Mượn từ đâu, mình điều chỉnh gì: xem [nguon.md](plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/nguon.md).
+
+## Giấy phép
+Dùng miễn phí cho bản thân và doanh nghiệp của mình, sửa được, chia sẻ được. **Không được bán lại.** Bản đủ: [LICENSE](LICENSE).

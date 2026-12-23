@@ -25,8 +25,8 @@ Chủ chỉ nói chuyện với người điều phối. Các vai khác trả l�
 Chủ không chọn được cách thì người điều phối chọn thay, nói vì sao, ghi sổ "chọn thay, chờ chủ xem", và chỉ làm phần hoàn tác được.
 
 ## Tám điều luật
-1. **Vấn đề trước, cách làm sau.** Gốc còn là suy đoán thì chưa bàn cách.
-2. **"Thế nào là đạt" viết trước khi làm.** Không ai được tự hạ, trừ chủ.
+1. **Chốt tiêu chí và bài test trước khi làm.** Việc nào cũng có hai thứ viết sẵn: thế nào là đạt, và bài test để đo đúng điều đó. Chưa có thì chưa làm. Thấy kết quả rồi thì không ai được hạ tiêu chí cho vừa. Muốn đổi thì chủ quyết, và ghi rõ là đổi sau. Việc nhỏ thì câu nhắc lại ý của chủ chính là tiêu chí.
+2. **Vấn đề trước, cách làm sau.** Gốc còn là suy đoán thì chưa bàn cách.
 3. **Người chấm khác người làm.** Mỗi vai một agent mới. Không gọi được thì tự chấm, nói rõ, cao nhất là đạt có điều kiện: vẫn đi tiếp, chủ xem rồi mới tính là đạt.
 4. **Có bằng chứng mới là xong.** Mỗi bản có một file kiểm chứng.
 5. **Rủi ro nhất thử trước.** Mỗi bản kiểm đúng một điều chưa chắc.

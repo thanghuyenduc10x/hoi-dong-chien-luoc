@@ -6,7 +6,7 @@ Chép đúng phần cần chấm vào lời giao. Đừng đưa cả `HO-SO.md`,
 - Đoạn 1: hình, câu vấn đề, lời chủ. Thước: bảy tiêu chí của đoạn 1.
 - Đoạn 4: cách đã chọn, bảng tình huống. Thước: cột "phải" và "không được" xảy ra.
 - Đoạn 5: PRD, câu vấn đề đã chốt. Thước: test của từng bước đoạn 5.
-- Đoạn 7: thư mục `V<số>/`, bằng chứng, bài mẫu. Thước: "Đạt khi" của version đó.
+- Đoạn 7: thư mục `V<số>/`, bằng chứng, bài mẫu. Thước: "Đạt khi" và bài test viết sẵn của version đó.
 
 **Giấu:** đáp án mình đoán sẽ ra, lời khen, kết luận của người làm.
 

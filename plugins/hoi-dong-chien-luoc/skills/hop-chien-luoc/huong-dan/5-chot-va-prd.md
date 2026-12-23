@@ -5,7 +5,7 @@ Vào khi cách đã chọn qua hết tình huống. Ra: PRD một trang, nói r�
 ## Từng bước
 1. **Thu hẹp:** giữ phần nhỏ nhất vẫn đi trọn từ đầu tới cuối. Chia ba: phải có, để sau, không làm. Test: chỉ có phần này thì gốc có được gỡ không?
 2. **Thông cáo đủ:** lấy bản năm dòng của cách đã chọn, sửa theo kết quả test, viết nửa trang. Con số chưa đạt thì ghi là mục tiêu.
-3. **PRD:** viết nốt theo `mau/prd-va-roadmap.md` cạnh `SKILL.md`. "Thế nào là đạt" có 3 đến 5 dòng, dòng nào cũng trả lời được có hay không.
+3. **PRD:** viết nốt theo `mau/prd-va-roadmap.md` cạnh `SKILL.md`. "Thế nào là đạt" có 3 đến 5 dòng, dòng nào cũng trả lời được có hay không, kèm một **bài test**: làm gì, thấy gì thì đạt. Viết bài test trước khi có sản phẩm.
 4. **Người chấm soát,** người điều phối sửa, tới khi đạt.
 5. **Chủ chốt:** đọc hai thứ, phạm vi và "thế nào là đạt". Hỏi chủ chốt không.
 

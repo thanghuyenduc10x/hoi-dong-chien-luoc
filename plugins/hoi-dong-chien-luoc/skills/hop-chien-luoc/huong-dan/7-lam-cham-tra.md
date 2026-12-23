@@ -1,6 +1,6 @@
 # Đoạn 7. Làm, chấm, trả
 
-Vào khi có "thế nào là đạt" đã chốt và một version để làm. Thiếu một trong hai thì chưa giao.
+Vào khi có đủ ba thứ: "thế nào là đạt" đã chốt, bài test viết sẵn, một version để làm. Thiếu một thứ thì chưa giao.
 
 ## Từng bước
 1. **Giao:** viết phiếu theo mẫu dưới, báo chủ khi nào xong. Test: người làm không phải hỏi lại.
@@ -31,6 +31,7 @@ Có **file kiểm chứng** theo `mau/file-kiem-chung.md` cạnh `SKILL.md`, đ�
 ```
 Việc: [một câu]    Version: [số, kiểm giả thiết gì]
 Thế nào là đạt: [chép nguyên từ PRD]
+Bài test: [chép nguyên từ PRD, phần thuộc version này]
 Bài mẫu: [đường dẫn / chưa có]
 Được đụng vào: [file nào]    Không được: [gì]
 Hạn: [giờ]    Nộp: [thư mục V<số>/, bằng chứng]

@@ -12,6 +12,7 @@ Ca nhỏ nhất: [làm gì → thấy gì → đạt/chưa]
 Ca thường gặp: [...]
 Ca làm nhầm rồi sửa: [...]
 Ô nhập đã bấm thử: [số]/[số]
+Bài test viết sẵn: đạt [số]/[số], trượt bài nào: [...]
 Bằng chứng: [ảnh, đường dẫn, số đo]
 Chưa thử được: [...]
 

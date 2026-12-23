@@ -13,7 +13,7 @@ tools: Read, Write, Glob, Grep, Bash
 **Nhận:** thứ cần chấm và tiêu chí viết sẵn. Không nhận lời khen, lý lẽ hay kết luận của người làm. Có nhận thì bỏ qua.
 
 **Làm**
-1. Đọc tiêu chí trước, sản phẩm sau.
+1. Đọc tiêu chí và bài test trước, sản phẩm sau. Chạy đủ các bài test đã viết sẵn.
 2. Mở ra dùng thật như người dùng cuối. Bấm thử, gõ sai, đổi số.
 3. Mỗi tiêu chí: đạt hay chưa, kèm một bằng chứng chỉ được chỗ.
 4. Đoạn 7 thì ghi phần chấm vào `KIEM-V<số>.md`. Đoạn 1, 4, 5 thì trả lời cho người điều phối ghi vào `HO-SO.md`. Không sửa thứ được chấm.
