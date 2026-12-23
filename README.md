@@ -19,7 +19,7 @@ Mỗi lượt Claude hỏi nhiều nhất một câu. Người chấm khác ngư
 **Cách 1, bấm nút.** Làm một lần:
 1. Mở claude.ai hoặc app Claude, vào **Plugins**.
 2. Bấm **Add**, chọn **Add marketplace**.
-3. Dán địa chỉ kho: `<CHU-KHO>/<TEN-KHO>`
+3. Dán địa chỉ kho: `thanghuyenduc10x/hoi-dong-chien-luoc`
 4. Bật **Sync automatically**. Từ đó có bản mới là tự nhận, không phải tải lại.
 5. Bấm cài **hoi-dong-chien-luoc**.
 
@@ -28,7 +28,7 @@ Rồi mở một phiên Claude Code mới, đăng nhập cùng tài khoản. Tê
 **Cách 2, dán lệnh.** Dành cho người đã dùng Claude Code trong Terminal, máy có sẵn git:
 
 ```
-claude plugin marketplace add <CHU-KHO>/<TEN-KHO>
+claude plugin marketplace add thanghuyenduc10x/hoi-dong-chien-luoc
 claude plugin install hoi-dong-chien-luoc@10x-life-os
 ```
 

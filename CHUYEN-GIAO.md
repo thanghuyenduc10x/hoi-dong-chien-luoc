@@ -95,6 +95,17 @@ hoi-dong-chien-luoc/
         └── nguon.md          mượn ý từ đâu
 ```
 
+**Tên nào Claude Code bắt buộc, tên nào mình tự đặt:**
+| Tên | Ai đặt | Đổi được không |
+|---|---|---|
+| `.claude-plugin/`, `plugin.json`, `marketplace.json` | Claude Code | Không. Đổi là không cài được |
+| `skills/`, `SKILL.md`, `agents/` | Claude Code | Không. Đổi là Claude không thấy đội |
+| `name`, `description`, `tools` ở đầu trang | Claude Code | Giữ chữ khoá, đổi phần nội dung |
+| `HIEN-CHUONG.md`, `huong-dan/`, `mau/`, `khung-du-an/`, `nguon.md` | Mình | Được, nhưng phải sửa mọi chỗ trỏ tới nó |
+| `CHUYEN-GIAO.md`, `bai-test/` | Mình, cho người đọc | Được. Claude không cần tới khi chạy |
+
+Claude không đoán nghĩa của tên file. Nó đọc `SKILL.md` trước, rồi mở đúng những trang `SKILL.md` chỉ tới.
+
 **Đặt tên:** chữ không dấu, nối bằng gạch ngang. Trang đọc theo thứ tự thì có số đứng đầu. Trang phải đọc trước và sổ thì viết hoa. Mỗi điều chỉ nằm một chỗ, nơi khác trỏ về.
 
 **Sửa ở đâu:**
