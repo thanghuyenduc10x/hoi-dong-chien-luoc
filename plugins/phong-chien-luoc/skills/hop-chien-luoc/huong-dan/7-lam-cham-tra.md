@@ -4,16 +4,16 @@ Vào khi có "thế nào là đạt" đã chốt và một version để làm. T
 
 ## Từng bước
 1. **Giao:** viết phiếu theo mẫu dưới, báo chủ khi nào xong. Test: người làm không phải hỏi lại.
-2. **Làm:** một agent con làm, rồi thử thật đủ ba ca: nhỏ nhất, thường gặp, làm nhầm rồi sửa. Ca nào kẹt thì chưa nộp. V0 chỉ để nhìn thì lần theo ba ca bằng mắt, dữ liệu giả.
-3. **Chấm:** một agent con khác chấm theo điểm kiểm chứng của version này. Ghi ra file trước, rồi mới báo: đạt, đạt có điều kiện, hoặc cần sửa.
-4. **Sửa:** "đạt có điều kiện" là chưa đạt. Sửa đúng điểm được nêu, chấm lại điểm đó.
+2. **Làm:** gọi vai **Người làm**, đưa phiếu. Người làm làm, rồi thử thật đủ ba ca: nhỏ nhất, thường gặp, làm nhầm rồi sửa. Ca nào kẹt thì chưa nộp. V0 chỉ để nhìn thì lần theo ba ca bằng mắt, dữ liệu giả. V0 có ô nhập thì bấm thử mọi ô trước khi trả.
+3. **Chấm:** gọi vai **Người chấm**, chấm theo điểm kiểm chứng của version này. Giao bằng `mau/loi-giao-nguoi-cham.md` cạnh `SKILL.md`. Ghi ra file trước, rồi mới báo: đạt, đạt có điều kiện, hoặc cần sửa.
+4. **Sửa:** "đạt có điều kiện" là chưa đạt, trừ khi tự chấm. Sửa đúng điểm được nêu, chấm lại điểm đó.
 5. **Trả:** báo chủ ba dòng: kết quả, bằng chứng, chỗ chưa chắc.
 6. **Đo lại** đúng con số ở đoạn 1. Ghi số trước, số sau, ngày đo. Chưa tới lúc đo thì ghi ngày xem lại vào hồ sơ.
 
-Trả V0 thì hỏi chủ một câu: cảm giác này đã đúng thứ anh chị muốn chưa?
+Trả V0 thì hỏi chủ một câu trả lời được bằng việc nhìn thấy, ví dụ: "Chị đưa tờ này cho một bạn ở quầy, bạn đó làm theo được không?" **Chủ chưa trả lời được thì V0 chưa xong:** đưa chủ ba câu để thử với người dùng, ghi ngày hẹn, dừng.
 
 ## Điểm test
-Có **file kiểm chứng** theo `../mau/file-kiem-chung.md`, đặt tên `KIEM-V<số>.md`, để cạnh `HO-SO.md`. Thứ làm ra để trong `V<số>/`. Không có file thì chưa xong.
+Có **file kiểm chứng** theo `mau/file-kiem-chung.md` cạnh `SKILL.md`, đặt tên `KIEM-V<số>.md`, để cạnh `HO-SO.md`. Thứ làm ra để trong `V<số>/`. Không có file thì chưa xong.
 
 Đo lại mà số đã đổi: tìm điểm giới hạn mới, hoặc dừng nếu đã tới đích. Số chưa đổi: cách sai thì về đoạn 3, gốc sai thì về đoạn 1.
 
@@ -24,7 +24,7 @@ Có **file kiểm chứng** theo `../mau/file-kiem-chung.md`, đặt tên `KIEM-
 - **Chưa có bài mẫu:** xin chủ trước khi giao. Chủ gửi sau thì cứ làm V0, chưa giao V1. Chủ không có thì V0 được nhận chính là bài mẫu.
 - **Ba sản phẩm đầu của một loại việc mới:** chủ và Người chấm chấm riêng. Đưa chủ sản phẩm và chỗ chưa chắc, chủ nói xong mới đưa lời Người chấm. Khớp cả ba thì chủ thôi kiểm loại việc đó.
 - **Xong, kẹt hay trễ:** tự báo một dòng, không để chủ phải hỏi.
-- **Chạm ra ngoài:** xin phép chủ từng lần, kèm kết quả chấm và đề xuất nên hay không.
+- **Cần gửi ra ngoài:** soạn sẵn để chủ gửi, theo hiến chương, kèm kết quả chấm và đề xuất nên hay không.
 
 ## Mẫu phiếu giao
 ```
@@ -32,10 +32,5 @@ Việc: [một câu]    Version: [số, kiểm giả thiết gì]
 Thế nào là đạt: [chép nguyên từ PRD]
 Bài mẫu: [đường dẫn / chưa có]
 Được đụng vào: [file nào]    Không được: [gì]
-Hạn: [giờ]    Nộp: [đường dẫn, bằng chứng]
+Hạn: [giờ]    Nộp: [thư mục V<số>/, bằng chứng]
 ```
-
-## Mượn từ đâu
-| Phần | Mượn từ | Mình điều chỉnh |
-|---|---|---|
-| Chốt "đạt" trước, đo lại sau | PDCA; Definition of Done, acceptance criteria | Đo xong thì quay về giải pháp hoặc gốc. Người chấm khác người làm là luật của mình |

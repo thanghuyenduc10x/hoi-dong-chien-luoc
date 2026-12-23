@@ -18,22 +18,19 @@ Luồng B: [vào/tuần] → [...]          →(chờ)→ ▲ [...]         → 
 - Làm được ngay: [một việc, hoàn tác được]
 
 ## Từng dòng, ghi rõ từ đâu
-Từ đâu chỉ có ba kiểu: lời người vướng, đo được, suy ra. Suy ra thì phải hỏi lại.
-- Lần gần nhất: [...] (từ đâu)
-- Tôi đang: [...] (từ đâu)
-- Con số bây giờ: [...] (từ đâu)
-- Vì: [...] (từ đâu)
-- Tôi muốn: [...] (từ đâu)
-- Để: [...] (từ đâu)
-- Mà vẫn: [...] (từ đâu)
+Từ đâu có bốn kiểu: lời người vướng, đo được, suy ra (phải hỏi lại), đề xuất (chờ chủ). Đề xuất chỉ dùng cho ba dòng cuối. Ghi vào sau mỗi dòng.
+- Lần gần nhất: [...]
+- Tôi đang: [...]
+- Con số bây giờ: [...]
+- Vì: [...]
+- Tôi muốn: [...]
+- Để: [...]
+- Mà vẫn: [...]
 
 ## Chấm
-Thật* [ ] · Một* [ ] · Có gốc* [ ] · Có số [ ] · Đáng giải [ ] · Có đích [ ] · Dễ hiểu [ ]
-Người chấm, không phải người viết: [...]
+Đạt [số]/7 tiêu chí của đoạn 1. Chưa đạt: [...]
+Người chấm: [ai, không phải người viết / tự chấm]
 Chủ nói "đúng, chính nó": [chưa / rồi, lúc nào]
-
-## Để sau
-[Chuyện khác lộ ra khi hỏi. Ghi lại, chưa giải.]
 
 ## Ví dụ tưởng tượng, một tiệm bánh
 > Tôi đang để khách hỏi bánh kem phải chờ trả lời, mất 6 trên 10 khách mỗi ngày, vì chỉ thợ trang trí biết mẫu nào làm kịp.

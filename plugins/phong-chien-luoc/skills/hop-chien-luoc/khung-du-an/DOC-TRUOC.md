@@ -34,8 +34,8 @@ Số đã dùng thì không dùng lại, kể cả khi việc bị bỏ.
 ## Ai ghi gì
 | File | Ai ghi | Luật |
 |---|---|---|
-| `SO-QUYET-DINH.md` | Claude ghi, anh chị nói | Chỉ ghi thêm ở cuối, không sửa dòng cũ |
-| `HO-SO.md` | Claude | Lời của anh chị chép nguyên văn |
+| `SO-QUYET-DINH.md` | Claude ghi, anh chị nói | Chỉ ghi thêm ở cuối, không sửa dòng cũ. Claude chọn thay thì ghi rõ là chọn thay |
+| `HO-SO.md` | Claude | Lời của anh chị chép nguyên văn, chỗ có tên khách, số điện thoại, số tiền thay bằng [đã bỏ] |
 | `KIEM-V<số>.md` | Người làm ghi phần thử, người chấm ghi phần chấm | Không có file này thì bản đó chưa xong |
 | `KINH-NGHIEM.md` | Claude đề xuất, anh chị đồng ý mới ghi | Mỗi điều một dòng |
 

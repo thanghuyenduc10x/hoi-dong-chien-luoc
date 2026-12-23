@@ -1,0 +1,43 @@
+#!/bin/bash
+# Thử nhóm A: cài, cập nhật, gỡ. Chạy ở thư mục kho:  bash bai-test/thu-cai-dat.sh
+# Dùng cấu hình tạm và một địa chỉ GitHub giả trỏ về bản sao trên máy.
+# Không đụng tới Claude đang dùng, không ra mạng. Chạy trên Mac hoặc Linux.
+SRC="$(cd "$(dirname "$0")/.." && pwd)"; W="$(mktemp -d)"; TEN=phong-chien-luoc@10x-life-os
+export CLAUDE_CONFIG_DIR="$W/cau-hinh"; mkdir -p "$CLAUDE_CONFIG_DIR"
+export GIT_AUTHOR_NAME=thu GIT_AUTHOR_EMAIL=thu@example.com GIT_COMMITTER_NAME=thu GIT_COMMITTER_EMAIL=thu@example.com GIT_TERMINAL_PROMPT=0
+HONG=0
+ket(){ if [ "$2" = 0 ]; then echo "ĐẠT   $1"; else echo "CHƯA  $1"; HONG=$((HONG+1)); fi; }
+hen(){ perl -e 'alarm 60; exec @ARGV' "$@"; }     # quá 60 giây thì coi là treo
+trong_may(){ find "$CLAUDE_CONFIG_DIR/plugins/cache" -type d -name hop-chien-luoc 2>/dev/null | while read -r d; do printf '%s %s\n' "$(stat -f %m "$d" 2>/dev/null || stat -c %Y "$d")" "$d"; done | sort -n | tail -1 | cut -d' ' -f2-; }
+
+mkdir "$W/nguon"; (cd "$SRC" && tar --exclude .git -cf - .) | tar -xf - -C "$W/nguon"; cd "$W/nguon" || exit 1
+git init -q -b main . && git add -A && git commit -qm ban-dau && git clone -q --bare . "$W/kho.git" && git remote add origin "$W/kho.git"
+export GIT_CONFIG_GLOBAL="$W/gitconfig"
+printf '[url "file://%s/kho.git"]\n\tinsteadOf = https://github.com/vi-du/phong-chien-luoc.git\n\tinsteadOf = git@github.com:vi-du/phong-chien-luoc.git\n\tinsteadOf = https://github.com/vi-du/phong-chien-luoc\n' "$W" > "$GIT_CONFIG_GLOBAL"
+
+claude plugin validate . >"$W/soat.txt" 2>&1; ket "Soát khuôn: không lỗi" $?
+
+claude plugin marketplace add vi-du/phong-chien-luoc >"$W/a1.txt" 2>&1 && claude plugin install $TEN >>"$W/a1.txt" 2>&1
+D="$(trong_may)"; (cd plugins/phong-chien-luoc && find . -type f ! -name .DS_Store | sort) >"$W/can.txt"
+(cd "$D/../.." 2>/dev/null && find . -type f ! -name .DS_Store | sort) >"$W/co.txt"
+[ -z "$(comm -23 "$W/can.txt" "$W/co.txt")" ] && [ -s "$W/co.txt" ]; ket "A1 Cài lần đầu: đủ $(wc -l <"$W/can.txt" | tr -d ' ') file, có $(ls "$D/../../agents" 2>/dev/null | wc -l | tr -d ' ') vai" $?
+
+mkdir -p "$W/viec/phong-chien-luoc"; echo "hồ sơ của chủ" >"$W/viec/phong-chien-luoc/HO-SO.md"; DAU="$(cksum <"$W/viec/phong-chien-luoc/HO-SO.md")"
+echo "dong moi" >>plugins/phong-chien-luoc/skills/hop-chien-luoc/SKILL.md; git commit -qam ban-moi && git push -q origin main
+claude plugin marketplace update 10x-life-os >"$W/a2.txt" 2>&1; claude plugin update $TEN >>"$W/a2.txt" 2>&1
+grep -q "dong moi" "$(trong_may)/SKILL.md"; ket "A2 Cập nhật: có dòng mới" $?
+[ "$DAU" = "$(cksum <"$W/viec/phong-chien-luoc/HO-SO.md")" ]; ket "A3 Cập nhật không đụng hồ sơ" $?
+
+claude plugin uninstall $TEN >"$W/a4.txt" 2>&1 && claude plugin install $TEN >>"$W/a4.txt" 2>&1; M=$?
+claude plugin list 2>/dev/null | grep -q "$TEN" && [ $M = 0 ] && [ "$DAU" = "$(cksum <"$W/viec/phong-chien-luoc/HO-SO.md")" ]; ket "A4 Gỡ rồi cài lại, hồ sơ còn nguyên" $?
+
+printf '[url "file://%s/khong-co.git"]\n\tinsteadOf = https://github.com/vi-du/sai-dia-chi.git\n\tinsteadOf = git@github.com:vi-du/sai-dia-chi.git\n' "$W" >>"$GIT_CONFIG_GLOBAL"
+hen claude plugin marketplace add vi-du/sai-dia-chi >"$W/a5.txt" 2>&1; M=$?
+[ $M != 0 ] && [ $M != 142 ] && ! claude plugin marketplace list 2>/dev/null | grep -q sai-dia-chi; ket "A5 Sai địa chỉ: báo lỗi, không cài nhầm" $?
+
+mkdir "$W/bin"; for l in claude node; do c="$(command -v $l)" && ln -s "$c" "$W/bin/$l"; done; PERL="$(command -v perl)"
+CLAUDE_CONFIG_DIR="$W/cau-hinh-2" PATH="$W/bin" "$PERL" -e 'alarm 60; exec @ARGV' claude plugin marketplace add vi-du/phong-chien-luoc >"$W/a6.txt" 2>&1; M=$?
+[ $M != 0 ] && [ $M != 142 ] && grep -qi git "$W/a6.txt"; ket "A6 Thiếu git: nói rõ, không treo" $?
+
+echo; [ $HONG = 0 ] && echo "Cả nhóm A đạt." || echo "Còn $HONG bài chưa đạt."
+echo "Bằng chứng từng bài ở: $W"; exit $HONG

@@ -1,16 +1,19 @@
 # Phòng Chiến lược
 
-Một bộ quy trình cho Claude Code, dành cho chủ doanh nghiệp. Anh chị kể chuyện đang vướng. Claude hỏi, tìm gốc, đưa ra vài cách, rồi làm tới khi có thứ dùng được.
+Một đội agent làm việc trong Claude Code, dành cho chủ doanh nghiệp. Anh chị kể chuyện đang vướng. Đội hỏi, tìm gốc, đưa ra vài cách, rồi làm tới khi có thứ dùng được.
+
+## Đội có ai
+Anh chị chỉ nói chuyện với **người điều phối**. Phía sau có bốn vai: **Tìm gốc**, **Phản biện**, **Người làm**, **Người chấm**. Mỗi vai có bản mô tả công việc riêng, cả đội theo một hiến chương. Xem [CHUYEN-GIAO.md](CHUYEN-GIAO.md).
 
 ## Được gì
-Bảy đoạn: vấn đề, phỏng vấn lại, giải pháp, test tình huống, chốt và PRD, roadmap, rồi làm, chấm, trả.
+Bảy đoạn: vấn đề, phỏng vấn lại, giải pháp, test tình huống, chốt việc, thứ tự làm, rồi làm, chấm, trả.
 
 Anh chị chỉ quyết ba chỗ:
 1. Chốt vấn đề.
 2. Chọn một cách.
 3. Chốt phạm vi và "thế nào là đạt".
 
-Mỗi lượt Claude chỉ hỏi một câu. Người chấm luôn khác người làm. Bản nào làm ra cũng kèm một file kiểm chứng.
+Mỗi lượt Claude hỏi nhiều nhất một câu. Người chấm khác người làm, không tách được thì Claude nói rõ là tự chấm. Bản nào làm ra cũng kèm một file kiểm chứng.
 
 ## Cài
 **Cách 1, bấm nút.** Làm một lần:
@@ -50,10 +53,18 @@ claude plugin update phong-chien-luoc@10x-life-os
 
 Hồ sơ của anh chị không bị đụng tới khi cập nhật.
 
+## Gặp lỗi khi cài
+| Máy báo | Nghĩa là | Làm gì |
+|---|---|---|
+| `Failed to clone marketplace repository` | Gõ sai địa chỉ kho, hoặc mất mạng. Máy có thể nhắc tới SSH, bỏ qua | Dán lại địa chỉ ở bước 3 |
+| `Executable not found in $PATH: "git"` | Máy chưa có git | Dùng cách 1, hoặc cài git rồi làm lại |
+| `not found in marketplace` | Gõ sai tên | Dán lại nguyên dòng lệnh |
+| Cài xong mà Claude không nhận ra | Phiên đang mở từ trước lúc cài | Đóng, mở phiên mới |
+
 ## Dữ liệu nằm đâu
-- Hồ sơ nằm trên máy của anh chị, trong thư mục `phong-chien-luoc/` của thư mục đang mở. Cập nhật bộ này không đụng tới hồ sơ.
+- Hồ sơ nằm trên máy của anh chị, trong thư mục `phong-chien-luoc/` của thư mục đang mở.
 - Bộ này không gửi hồ sơ về cho người làm ra nó. Nội dung trò chuyện vẫn đi qua Claude như mọi lần dùng.
-- Claude được dặn không gửi gì ra ngoài, không xoá file, và xin phép từng lần khi một việc chạm ra ngoài.
+- Claude được dặn không tự gửi gì ra ngoài, chỉ soạn sẵn để anh chị gửi. Không xoá file. Ghi dữ liệu thật hay đổi cấu hình thì xin phép từng lần.
 - Đừng ghi tên khách, số điện thoại, số tiền vào hồ sơ.
 
 ## Chưa làm được gì
@@ -63,4 +74,4 @@ Hồ sơ của anh chị không bị đụng tới khi cập nhật.
 - Không tự gọi khách, không tự đăng bài, không tự nhắc khi Claude Code đã đóng.
 
 ## Nguồn
-Bộ này mượn ý từ vài framework quen thuộc. Cuối mỗi trang trong `huong-dan/` có bảng ghi mượn từ đâu, mình điều chỉnh gì. Mình nói "mượn từ", không nói "theo chuẩn", vì có phần mới đọc qua bài viết và bản tóm tắt, chưa đọc trọn sách gốc.
+Bộ này mượn ý từ vài framework quen thuộc. Mượn từ đâu, mình điều chỉnh gì: xem [nguon.md](plugins/phong-chien-luoc/skills/hop-chien-luoc/nguon.md).

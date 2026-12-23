@@ -1,6 +1,6 @@
 # Mẫu file kiểm chứng
 
-Mỗi version một file, tên `KIEM-V<số>.md`, để cạnh `HO-SO.md`. Người làm ghi phần thử. Người chấm ghi phần chấm.
+Mỗi version một file, tên `KIEM-V<số>.md`, để cạnh `HO-SO.md`. Người làm ghi phần thử. Người chấm ghi phần chấm. Tự chấm thì cao nhất là đạt có điều kiện.
 
 ```
 KIỂM CHỨNG · PD-[số] · V[số] · [ngày, giờ]
@@ -11,10 +11,11 @@ Ai thử, thử trên gì: [...]
 Ca nhỏ nhất: [làm gì → thấy gì → đạt/chưa]
 Ca thường gặp: [...]
 Ca làm nhầm rồi sửa: [...]
+Ô nhập đã bấm thử: [số]/[số]
 Bằng chứng: [ảnh, đường dẫn, số đo]
 Chưa thử được: [...]
 
-Người chấm: [ai, không phải người làm]
+Người chấm: [ai, không phải người làm / tự chấm]
 Lời chấm: [đạt / đạt có điều kiện / cần sửa, ở đâu]
 Người dùng nói: [lời nguyên văn, giờ / chưa]
 

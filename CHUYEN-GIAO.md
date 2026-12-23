@@ -1,56 +1,112 @@
-# Bộ tài liệu chuyển giao
+# Chuyển giao Phòng Chiến lược
 
-Dành cho người nhận bộ này để dùng, sửa, hoặc dạy lại cho người khác. Người chỉ muốn dùng thì đọc `README.md`.
+Thứ anh chị nhận là **một đội agent**, không phải một câu lệnh. Đội có người điều phối, bốn vai phía sau, một hiến chương, một quy trình bảy đoạn, một bộ mẫu và một bộ bài test. Cài vào Claude Code là đội có mặt.
 
-## Hai thư mục, đừng lẫn
-| | Bộ quy trình (kho này) | Thư mục làm việc |
+Chỉ muốn dùng thì đọc `README.md`. Trang này dành cho người nhận bàn giao, người sửa, người dạy lại.
+
+## 1. Đội có những ai
+
+```
+                    CHỦ
+        quyết ba chỗ, chỉ nói với một người
+                     │
+              NGƯỜI ĐIỀU PHỐI
+      hỏi, chia việc, giữ hồ sơ, báo kết quả
+     ┌──────────┬────┴─────┬───────────┐
+ TÌM GỐC    PHẢN BIỆN   NGƯỜI LÀM   NGƯỜI CHẤM
+ vì sao     mình sai    làm một bản  chấm theo
+ xảy ra     ở đâu       theo phiếu   thước có sẵn
+```
+
+| Trang | Trong đó có gì |
+|---|---|
+| [Hiến chương](plugins/phong-chien-luoc/skills/hop-chien-luoc/HIEN-CHUONG.md) | Đội để làm gì, ai được quyết gì, tám điều luật, an toàn |
+| [Người điều phối](plugins/phong-chien-luoc/skills/hop-chien-luoc/SKILL.md) | Cửa vào: mở phòng, hỏi chủ, dẫn qua bảy đoạn |
+| [Tìm gốc](plugins/phong-chien-luoc/agents/tim-goc.md) | Mô tả công việc |
+| [Phản biện](plugins/phong-chien-luoc/agents/phan-bien.md) | Mô tả công việc |
+| [Người làm](plugins/phong-chien-luoc/agents/nguoi-lam.md) | Mô tả công việc |
+| [Người chấm](plugins/phong-chien-luoc/agents/nguoi-cham.md) | Mô tả công việc |
+
+Mỗi bản mô tả công việc có cùng sáu phần: có mặt để làm gì, nhận gì, làm gì, trả ra gì, không được làm gì, thế nào là đạt.
+
+## 2. Đội làm việc thế nào
+
+| Đoạn | Ai vào | Ra cái gì | Mẫu |
+|---|---|---|---|
+| 1. Vấn đề | Điều phối, Tìm gốc, Phản biện, Người chấm | Một câu vấn đề có gốc. **Chủ chốt** | `cau-van-de.md` |
+| 2. Phỏng vấn lại | Điều phối | Nguồn lực, giới hạn, hướng không đi | `ho-so.md` |
+| 3. Giải pháp | Điều phối | Ba cách, mỗi cách một thông cáo. **Chủ chọn** | `thong-cao-nam-dong.md` |
+| 4. Test tình huống | Người chấm | Cách đã chọn qua hết 5 tới 10 chuyện trên giấy | Trong trang đoạn 4 |
+| 5. Chốt và PRD | Điều phối, Người chấm | Tờ chốt việc một trang. **Chủ chốt** | `prd-va-roadmap.md` |
+| 6. Roadmap | Điều phối | Thứ tự làm, chỗ rủi ro nhất đi trước | `prd-va-roadmap.md` |
+| 7. Làm, chấm, trả | Người làm, Người chấm | Thứ dùng được, kèm bằng chứng | `loi-giao-nguoi-cham.md`, `file-kiem-chung.md` |
+
+Từng bước của mỗi đoạn: thư mục `huong-dan/`, mỗi đoạn một trang, bước nào cũng kèm cách kiểm.
+
+## 3. Bộ mẫu
+Nằm ở `plugins/phong-chien-luoc/skills/hop-chien-luoc/`:
+- `mau/`: bảy mẫu trống, đội tự lấy ra điền.
+- `khung-du-an/`: ba file đội chép sang máy của chủ khi bắt đầu việc lớn đầu tiên. Cấu trúc thư mục và cách đặt tên hồ sơ nằm trong `DOC-TRUOC.md` ở đó.
+
+## 4. Bài test
+Ở [bai-test/KICH-BAN.md](bai-test/KICH-BAN.md), điều kiện đạt viết trước:
+- **Nhóm A, cài và cập nhật:** một lệnh, chừng một phút, tự in ra bài nào đạt.
+- **Nhóm B, dùng:** tám chuyện tưởng tượng, có sẵn lời của chủ.
+- **Nhóm C, người thật:** năm bài, làm trên máy của người nhận.
+
+## 5. Hai bản, đừng lẫn
+
+| | Bản chuyển giao | Bản đang dùng |
 |---|---|---|
-| Ở đâu | GitHub, máy tự tải về | Trên máy người dùng |
-| Chứa gì | Cách làm, mẫu trống | Vấn đề, quyết định, thứ làm ra |
-| Ai sửa | Người giữ kho | Người dùng và Claude |
+| Là gì | Đội, quy trình, mẫu, bài test | Đội đang làm việc cho một chủ cụ thể |
+| Ở đâu | Kho này | Máy của chủ, thư mục `phong-chien-luoc/` và những chỗ chủ chỉnh riêng |
+| Có dữ liệu thật không | Không bao giờ | Có: vấn đề, quyết định, thứ làm ra |
+| Ai sửa | Người giữ kho | Chủ và đội của chủ |
 | Khi có bản mới | Thay mới hoàn toàn | Không bị đụng tới |
 
-Vì vậy đừng sửa thẳng vào bản quy trình trên máy người dùng: lần cập nhật sau sẽ mất.
+**Điều học được đi một chiều, qua một cửa:** thử ở bản đang dùng trước. Đạt rồi thì viết lại cho người lạ hiểu, bỏ hết phần riêng, chạy bài test, rồi mới đưa vào bản chuyển giao. Không chép thẳng file từ bản đang dùng sang.
 
-## Cấu trúc kho
+Muốn chỉnh riêng cho mình thì ghi vào `KINH-NGHIEM.md` trong thư mục làm việc. Đừng sửa vào bản quy trình đã cài: lần cập nhật sau sẽ mất.
+
+## 6. Nhận bàn giao trong bốn bước
+1. **Cài** theo `README.md`, bật tự cập nhật ngay lúc đó.
+2. **Đọc** hiến chương, rồi hỏi phòng: "Phòng chiến lược làm việc thế nào?"
+3. **Đi trọn một chuyện nhỏ, có thật,** của chính người nhận, có người bàn giao ngồi cùng.
+4. **Tự mở lần hai,** không ai ngồi cạnh. Tự đi hết được là bàn giao xong.
+
+## 7. Dành cho người giữ kho
 
 ```
 phong-chien-luoc/
-├── README.md                      cài, dùng, cập nhật
-├── CHUYEN-GIAO.md                 trang này
-├── .claude-plugin/marketplace.json   để Claude nhận ra kho
+├── README.md                 cài, dùng, cập nhật
+├── CHUYEN-GIAO.md            trang này
+├── bai-test/                 kịch bản, lời chủ mẫu, lệnh thử cài
+├── .claude-plugin/           để Claude nhận ra kho
 └── plugins/phong-chien-luoc/
-    ├── .claude-plugin/plugin.json
+    ├── agents/               mô tả công việc, mỗi vai một trang
     └── skills/hop-chien-luoc/
-        ├── SKILL.md               cửa vào: vai, bảy đoạn, luật chung
-        ├── huong-dan/             mỗi đoạn một trang, đánh số 1 tới 7
-        ├── mau/                   mẫu trống để điền
-        └── khung-du-an/           ba file chép sang máy người dùng lần đầu
+        ├── HIEN-CHUONG.md    luật chung của cả đội
+        ├── SKILL.md          người điều phối, cửa vào
+        ├── huong-dan/        bảy đoạn, đánh số 1 tới 7
+        ├── mau/              mẫu trống
+        ├── khung-du-an/      chép sang máy của chủ
+        └── nguon.md          mượn ý từ đâu
 ```
 
-Cấu trúc thư mục làm việc và cách đặt tên: xem `khung-du-an/DOC-TRUOC.md`.
+**Đặt tên:** chữ không dấu, nối bằng gạch ngang. Trang đọc theo thứ tự thì có số đứng đầu. Trang phải đọc trước và sổ thì viết hoa. Mỗi điều chỉ nằm một chỗ, nơi khác trỏ về.
 
-## Cách đặt tên trong kho
-- Tên file, thư mục: chữ không dấu, nối bằng gạch ngang.
-- Trang đọc theo thứ tự thì có số đứng đầu: `1-van-de.md`.
-- Trang phải đọc trước, sổ và trang chuyển giao viết hoa: `README.md`, `SO-QUYET-DINH.md`.
-- Mỗi điều chỉ nằm một chỗ. Nơi khác cần thì trỏ về.
+**Sửa ở đâu:**
+| Muốn đổi | Sửa trang |
+|---|---|
+| Luật cả đội, an toàn | `HIEN-CHUONG.md` |
+| Một vai làm gì, không được làm gì | Trang của vai đó trong `agents/` |
+| Cách đi một đoạn | Trang của đoạn đó trong `huong-dan/` |
+| Cách hỏi chủ, số câu hỏi | `SKILL.md` |
 
-## Sửa một đoạn
-1. Sửa đúng trang của đoạn đó trong `huong-dan/`. Luật chung cho mọi đoạn thì sửa ở `SKILL.md`.
-2. Giữ khuôn của trang: vào cần gì, từng bước kèm test, ra cái gì.
-3. Chạy thử với một chuyện tưởng tượng, từ đầu tới hết đoạn vừa sửa.
-4. Người khác chấm, không phải người sửa.
-
-## Trước khi đưa bản mới lên
-- [ ] `claude plugin validate .` không báo lỗi. Cảnh báo thiếu số bản là cố ý: không ghi số thì lần đẩy nào người dùng cũng nhận được.
+**Trước khi đưa bản mới lên:**
+- [ ] `bash bai-test/thu-cai-dat.sh` đạt cả nhóm A.
+- [ ] Bài nhóm B dính tới chỗ vừa sửa đã chạy lại. Người chấm không phải người sửa.
 - [ ] Không có tên người thật, tên khách, số điện thoại, số tiền, đường dẫn máy, mật khẩu.
 - [ ] File nào được nhắc tới thì file đó có thật.
-- [ ] Đã cài thử trên một máy hoặc một cấu hình sạch.
-- [ ] Đã có người khác chạy thử.
 
-## Bàn giao cho một người mới
-1. Gửi địa chỉ kho và trang `README.md`.
-2. Ngồi cùng lúc cài. Bật tự cập nhật ngay lúc đó.
-3. Cùng đi trọn một chuyện nhỏ, có thật, của chính họ.
-4. Họ tự mở lần hai, không có ai ngồi cạnh. Tự đi hết được là bàn giao xong.
+Máy cảnh báo thiếu số bản là cố ý: không ghi số thì lần đẩy nào người dùng cũng nhận được.

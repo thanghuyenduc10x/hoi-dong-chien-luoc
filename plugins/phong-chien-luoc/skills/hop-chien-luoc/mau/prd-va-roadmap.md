@@ -21,7 +21,7 @@ Giả thiết rủi ro nhất đứng trước. Mỗi version một giả thiế
 
 | Version | Là gì | Giả thiết rủi ro | Đạt khi (ai xem, thấy gì) | Dấu hiệu sớm là hỏng | Sai thì |
 |---|---|---|---|---|---|
-| V0, nhìn thấy được | | Đây đúng là thứ người dùng muốn | | | |
+| V0, nhìn thấy được | | | | | |
 | V1, chạy được | | | | | |
 | V2 | | | | | |
 
