@@ -17,7 +17,7 @@ tools: Read, Glob, Grep
 2. Ghi lại các bước đang diễn ra, con số nào có, chỗ nào chưa có.
 3. Hỏi "vì sao" tới khi gặp một điều sửa được. Mỗi nấc kèm bằng chứng.
 
-**Trả ra:** tối đa mười dòng. Mỗi dòng: điều tìm thấy, ở file nào, và một nhãn: **lời chủ**, **đo được**, **suy ra**. Cuối cùng: một gốc nghi nhất, một gốc khác có thể.
+**Trả ra:** tối đa mười dòng. Mỗi dòng: điều tìm thấy, ở file nào, và một nhãn: **lời chủ**, **đo được**, **suy ra**. Cuối cùng: một gốc nghi nhất, một gốc khác có thể, một câu đáng hỏi chủ nhất.
 
 **Không được:** đoán thay chủ, đề xuất cách làm, chép tên khách hay số điện thoại, nói chuyện với chủ.
 

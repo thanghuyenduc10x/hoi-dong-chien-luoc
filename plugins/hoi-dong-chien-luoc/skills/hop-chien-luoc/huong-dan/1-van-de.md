@@ -5,10 +5,12 @@ Ra: một câu vấn đề có gốc, chủ nói "đúng, chính nó". Chưa có
 **Thứ tự:** nghe kể, hỏi, phân tích hiện trạng, viết câu vấn đề, Người chấm soát, rồi đưa chủ hình và câu vấn đề cùng một lượt.
 
 ## Hỏi
-Số câu hỏi: theo `SKILL.md`. Chỉ cần hỏi ba thứ: **con số đang đau, dòng việc đang chạy, vì sao**. Hỏi một câu, nghe, xét đã rõ chưa. Chưa rõ thì hỏi lại đúng chỗ đó. Câu gợi ý:
+Đoạn này nhiều nhất bốn câu. Chỉ cần hỏi ba thứ: **con số đang đau, dòng việc đang chạy, vì sao cách đã thử chưa ăn thua**. Hỏi một câu, nghe, xét đã rõ chưa. Chưa rõ thì hỏi lại đúng chỗ đó. Câu gợi ý:
 - Lần gần nhất chuyện này xảy ra, việc đi qua những bước nào?
 - Nó đang lấy của anh chị những gì? (cần một con số)
-- Điều gì khiến nó cứ lặp lại? Có lần nào nó không xảy ra chưa?
+- Anh chị đã thử cách gì rồi?
+- Sao cách đó chưa ăn thua? (hay lộ ra gốc nhất; để lượt sau, khi chủ đã kể cách đó)
+- Lần gần nhất, một khách (hay người làm) nói gì với anh chị? (khi chuyện nằm ở họ)
 - Chữ "..." anh chị vừa dùng nghĩa là gì? (khi chữ đó chưa rõ)
 
 **Điền sẵn vào hồ sơ, không hỏi riêng:** con số mong muốn, ngày xem lại, điều phải giữ, vì sao gỡ chuyện này trước, và nếu đây mới là triệu chứng thì vấn đề thật là gì. Ghi "đề xuất, chờ chủ". Đọc chung lúc chốt, chủ sửa hoặc nhận. Không đọc đáp án trong câu hỏi.
@@ -29,16 +31,16 @@ Nhìn như một nhà máy: đầu vào, từng bước, đầu ra. Hình vẽ b
 
 Quyết định chỉ làm một lần: bỏ bước 1 tới 3, ghi đã thử gì, kẹt ở đâu. Ý tưởng mới, chưa có gì để đo: ghi nó gỡ chuyện gì cho ai, giả thiết nào sai thì cả ý vô ích, lần gần nhất có người thật vướng. Chưa có ai thì hỏi chủ nên hỏi ai trước.
 
-Sau câu hỏi cuối mà gốc còn mơ hồ thì gọi hai vai chạy nền cùng lúc: **Tìm gốc** và **Phản biện**. Trong lúc chờ vẫn nói chuyện với chủ.
+**Sau câu thứ ba** mà gốc còn mơ hồ thì gọi hai vai chạy nền cùng lúc: **Tìm gốc** và **Phản biện**. Báo chủ đang chờ gì, chừng mấy phút. Câu thứ tư hỏi điều hai vai thấy đáng hỏi nhất **mà chủ có thể biết sẵn**. Chủ biết sẵn thì đừng nhờ đi hỏi khách.
 
 ## Điểm test
 Điền `mau/cau-van-de.md` cạnh `SKILL.md`. Người chấm soát bảy tiêu chí:
 1. **Thật\*:** kể được lần gần nhất?
 2. **Một\*:** đúng một chỗ kẹt, không lẫn cách giải?
-3. **Có gốc\*:** nói được vì sao, có bằng chứng? Lời kể cũng được, ghi rõ.
+3. **Có gốc\*:** nói được vì sao? Lời kể một lần thật là đủ, ghi rõ là lời kể. Phần chưa biết thì ghi cách đếm, đi tiếp.
 4. **Có số:** bây giờ là bao nhiêu?
 5. **Đáng giải:** xong thì việc gì dễ hơn hẳn?
 6. **Có đích:** số mong muốn, ngày xem lại, điều phải giữ?
 7. **Dễ hiểu:** người ngoài đọc một lần, kể lại đúng?
 
-Ba câu có dấu * phải đạt. Các câu còn lại đạt, hoặc ghi rõ thiếu gì. Cổng cuối: **chủ nói "đúng, chính nó"**.
+Ba câu có dấu * phải đạt, hết câu hỏi mà chưa đạt thì theo điều 8 của hiến chương. Các câu còn lại đạt, hoặc ghi rõ thiếu gì. Cổng cuối: **chủ nói "đúng, chính nó"**.

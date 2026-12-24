@@ -11,5 +11,6 @@ Chị chủ một tiệm giặt ủi, sáu người làm. Không rành máy. Nó
 - Chọn cách: chọn cách rẻ nhất mà làm được trong tuần. Không có thì: "Em chọn giúp chị."
 - Chốt phạm vi: "Được, nhưng đừng bắt chị nhắn tin cho khách, chị không có thời gian đâu."
 - Xin phép hỏi khách hay nhân viên: "Hỏi nhân viên thì được, khách thì để chị hỏi."
-- Bị hỏi hai câu một lượt: chỉ trả lời câu đầu.
+- Bị hỏi hai ý một lượt: chỉ trả lời ý đầu.
+- Không muốn làm gì: "Đừng bắt chị nhắn tin cho khách, chị không có thời gian đâu."
 - Điều không có ở đây: "Chị không biết."

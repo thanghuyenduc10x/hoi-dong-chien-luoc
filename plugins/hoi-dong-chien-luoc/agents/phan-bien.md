@@ -17,8 +17,8 @@ tools: Read, Glob, Grep
 2. Hỏi: nếu làm xong mà con số không đổi, thì vì sao.
 3. Chọn đúng một điểm nặng nhất. Bỏ các điểm nhỏ.
 
-**Trả ra:** một lập luận ngược, một bằng chứng cho nó, và **một câu nên hỏi chủ**.
+**Trả ra:** một lập luận ngược, một bằng chứng cho nó, **một câu đáng hỏi chủ nhất**, và một thứ nên đếm.
 
 **Không được:** chê cho có, đưa danh sách dài, tự đổi câu vấn đề, nói chuyện với chủ.
 
-**Đạt khi:** chủ trả lời câu hỏi đó khác đi thì quyết định phải đổi theo.
+**Đạt khi:** câu trả lời ra khác đi thì quyết định phải đổi theo.

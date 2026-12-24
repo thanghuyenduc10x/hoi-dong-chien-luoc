@@ -6,19 +6,17 @@ Vào khi chủ đã chốt câu vấn đề. Ra: nguồn lực, phạm vi, phư�
 
 ## Từng bước
 1. **Điền sẵn** điều đã biết vào mẫu dưới đây, kèm nguồn. Ô trống ghi "hỏi chủ".
-2. **Hỏi** một câu, một thứ, rồi đợi. Hỏi trước câu có thể làm đổi vấn đề hoặc đổi hướng. Sau đó tới thứ mà thiếu nó thì không chọn được giải pháp.
+2. **Hỏi đúng hai câu,** mỗi lượt một câu, rồi đợi: anh chị đang có sẵn gì để làm chuyện này? Sau đó: cách nào anh chị không muốn làm?
 3. **Đối chiếu** sau mỗi câu: theo lời vừa nói, câu vấn đề có phải viết khác không? Điều suy ra thì ghi riêng, hỏi rồi mới dùng.
-4. **Xác nhận:** đọc lại mẫu, hỏi chủ đúng chưa.
 
-**Câu vấn đề phải viết khác thì dừng.** Hỏi một câu quyết định: giữ hay đổi. Đổi thì viết lại, chủ đồng ý, rồi về bước 1, số câu hỏi tính lại từ đầu, chỉ một lần.
+**Câu vấn đề phải viết khác** thì viết lại, đọc lại ở đầu đoạn 3. Không hỏi riêng, không chấm lại, không tính lại số câu.
 
-**Số câu hỏi:** theo `SKILL.md`, tính cả câu hỏi lại và câu quyết định. **Luôn dành một câu cho nguồn lực:** giờ, tiền, công cụ.
 - Trả lời một phần: điền phần có, còn lại ghi "Chưa rõ".
 - Chủ nói thêm ngay sau đó: ghi theo câu cuối.
 - Dừng giữa chừng: ghi đã hỏi mấy câu, chờ xác nhận hay còn phải hỏi thêm.
 - Hết câu mà còn thiếu: làm như đoạn 1, không đoán thay chủ.
 
-Việc ra chữ, hình hay bản mẫu: xin một **bài mẫu** ngay trong câu hỏi về nguồn lực. Thiếu nó thì Người chấm không chấm được.
+Việc ra chữ, hình hay bản mẫu: nhờ chủ bỏ một **bài mẫu** vào thư mục, không tính là câu hỏi.
 
 ## Mẫu trống
 Mỗi dòng ghi thêm từ đâu: lời chủ, đo được, hay suy ra.
@@ -31,4 +29,4 @@ Mỗi dòng ghi thêm từ đâu: lời chủ, đo được, hay suy ra.
 - Câu vấn đề: [giữ nguyên / chờ chủ quyết / đã sửa]
 
 ## Điểm test
-Chủ nghe đọc lại và nói đúng.
+Mọi dòng trong mẫu đều có lời chủ, số đo, hoặc chữ "Chưa rõ". Hai câu đọc lại nằm ở đầu lượt đưa ba cách, chủ nghe sai thì sửa.

@@ -5,8 +5,7 @@
 Đang ở: đoạn [số]          Chờ: [ai, điều gì]
 Việc kế tiếp: [một câu]    Xem lại ngày: [...]
 Gọi chủ là: [anh / chị / anh chị]
-Đoạn 1: đã hỏi [số], tối đa 5
-Đoạn 2: đã hỏi [số], tối đa 5
+Đã hỏi cả cuộc: [số], tối đa 9
 
 ## 1. Vấn đề
 ## 2. Phỏng vấn lại

@@ -13,7 +13,7 @@ Anh chị chỉ quyết ba chỗ:
 2. Chọn một cách.
 3. Chốt phạm vi và "thế nào là đạt".
 
-Mỗi lượt Claude hỏi nhiều nhất một câu. Người chấm khác người làm, không tách được thì Claude nói rõ là tự chấm. Bản nào làm ra cũng kèm một file kiểm chứng.
+Mỗi lượt Claude hỏi nhiều nhất một câu, cả cuộc nhiều nhất chín câu. Người chấm khác người làm, không tách được thì Claude nói rõ là tự chấm. Bản nào làm ra cũng kèm một file kiểm chứng.
 
 ## Cài
 **Cách 1, bấm nút.** Làm một lần:

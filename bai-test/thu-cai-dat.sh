@@ -37,6 +37,19 @@ cat "$W/trang.txt"; [ ! -s "$W/trang.txt" ]; ket "Soát trang: không trang nào
   if ls agents | grep -qi coo; then echo "COO nằm nhầm trong agents/"; fi ) >"$W/vai.txt"
 cat "$W/vai.txt"; [ ! -s "$W/vai.txt" ]; ket "Soát vai: đủ năm vai, mỗi vai đủ sáu phần" $?
 
+# Tên từng người phải khớp ở cửa vào, hiến chương, lời giải thích. Chủ đổi tên thì tên chủ đặt phải thắng, và có chỗ ghi.
+( cd plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc
+  sed -n 's/^| \*\*\(.*\)\*\* · .*/\1/p' NHAN-SU.md >"$W/ten-doi.txt"; [ "$(wc -l <"$W/ten-doi.txt")" -eq 5 ] || echo "NHAN-SU.md không đủ năm tên"
+  sed -n '/^description:/,/^---/p' SKILL.md >"$W/cua-vao.txt"
+  while read -r t; do for f in "$W/cua-vao.txt" HIEN-CHUONG.md mau/loi-giai-thich.md; do grep -qF "$t" "$f" || echo "$(basename "$f") thiếu tên: $t"; done; done <"$W/ten-doi.txt"
+  grep -qF "đổi tên" "$W/cua-vao.txt" || echo "cửa vào không nhận chuyện đổi tên"
+  for f in SKILL.md HIEN-CHUONG.md; do grep -qF "tên chủ đặt" "$f" || echo "$f chưa nói tên chủ đặt thắng"; done
+  grep -qF "## Tên gọi" khung-du-an/KINH-NGHIEM.md || echo "KINH-NGHIEM.md chưa có chỗ ghi tên" ) >"$W/ten.txt"
+cat "$W/ten.txt"; [ ! -s "$W/ten.txt" ]; ket "Soát tên: khớp ở mọi trang, tên chủ đặt thắng" $?
+grep -rnE 'tối đa [0-9]+' plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/mau/ho-so.md | grep -v 'cả cuộc.*tối đa 9' >"$W/so-cau.txt"
+grep -q 'nhiều nhất chín câu' plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/SKILL.md && grep -q 'nhiều nhất chín câu' plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/HIEN-CHUONG.md && grep -q 'cả cuộc.*tối đa 9' plugins/hoi-dong-chien-luoc/skills/hop-chien-luoc/mau/ho-so.md || echo "Số câu tối đa chưa khớp ở ba trang" >>"$W/so-cau.txt"
+cat "$W/so-cau.txt"; [ ! -s "$W/so-cau.txt" ]; ket "Soát số câu: ba trang cùng nói tối đa chín" $?
+
 claude plugin marketplace add vi-du/hoi-dong-chien-luoc >"$W/a1.txt" 2>&1 && claude plugin install $TEN >>"$W/a1.txt" 2>&1
 D="$(trong_may)"; (cd plugins/hoi-dong-chien-luoc && find . -type f ! -name .DS_Store | sort) >"$W/can.txt"
 (cd "$D/../.." 2>/dev/null && find . -type f ! -name .DS_Store | sort) >"$W/co.txt"
